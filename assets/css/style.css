@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --primary: #3b82f6;
+    --secondary: #1e293b;
+}
+
+body {
+    @apply bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 font-sans;
+}
+
+.card {
+    @apply bg-white dark:bg-slate-800 rounded-lg shadow-md overflow-hidden;
+}
+
+.btn {
+    @apply px-4 py-2 rounded-md transition duration-200 font-medium;
+}
+
+.btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700;
+}
+
+.btn-secondary {
+    @apply bg-slate-200 text-slate-800 hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-100 dark:hover:bg-slate-600;
+}

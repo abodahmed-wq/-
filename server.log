@@ -1,0 +1,16 @@
+[Sat May 16 05:43:41 2026] PHP 8.3.6 Development Server (http://0.0.0.0:8000) started
+[Sat May 16 05:44:17 2026] 127.0.0.1:39570 Accepted
+[Sat May 16 05:44:17 2026] 127.0.0.1:39570 [200]: GET /index.php
+[Sat May 16 05:44:17 2026] 127.0.0.1:39570 Closing
+[Sat May 16 05:44:18 2026] 127.0.0.1:39582 Accepted
+[Sat May 16 05:44:18 2026] 127.0.0.1:39592 Accepted
+[Sat May 16 05:44:18 2026] 127.0.0.1:39582 [200]: GET /assets/css/style.css
+[Sat May 16 05:44:18 2026] 127.0.0.1:39582 Closing
+[Sat May 16 05:44:18 2026] 127.0.0.1:39592 [404]: GET /assets/js/main.js - No such file or directory
+[Sat May 16 05:44:18 2026] 127.0.0.1:39592 Closing
+[Sat May 16 05:44:22 2026] 127.0.0.1:38736 Accepted
+[Sat May 16 05:44:22 2026] 127.0.0.1:38736 [200]: GET /login.php
+[Sat May 16 05:44:22 2026] 127.0.0.1:38736 Closing
+[Sat May 16 05:44:22 2026] 127.0.0.1:38744 Accepted
+[Sat May 16 05:44:22 2026] 127.0.0.1:38744 [200]: GET /assets/css/style.css
+[Sat May 16 05:44:22 2026] 127.0.0.1:38744 Closing
